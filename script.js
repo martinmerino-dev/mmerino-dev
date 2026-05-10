@@ -22,6 +22,7 @@ const translations = {
         nav_about: 'About',
         nav_projects: 'Projects',
         nav_contact: 'Contact',
+        nav_cv: 'CV',
         
         // Hero
         hero_subtitle: 'Full-Stack Developer',
@@ -66,6 +67,7 @@ const translations = {
         contact_title: 'Get in Touch',
         contact_subtitle: "Let's work together",
         contact_text: "I'm always open to discussing new projects, opportunities, or collaborations. Feel free to reach out!",
+        contact_cv_link: 'View CV',
         
         // Footer
         footer_text: '© 2026 mmerinodev. All rights reserved.'
@@ -75,6 +77,7 @@ const translations = {
         nav_about: 'Sobre Mí',
         nav_projects: 'Proyectos',
         nav_contact: 'Contacto',
+        nav_cv: 'CV',
         
         // Hero
         hero_subtitle: 'Desarrollador Full-Stack',
@@ -119,6 +122,7 @@ const translations = {
         contact_title: 'Contacto',
         contact_subtitle: 'Trabajemos juntos',
         contact_text: 'Siempre estoy abierto a discutir nuevos proyectos, oportunidades o colaboraciones. ¡No dudes en contactarme!',
+        contact_cv_link: 'View CV',
         
         // Footer
         footer_text: '© 2026 mmerinodev. Todos los derechos reservados.'
@@ -172,6 +176,24 @@ function setLanguage(lang) {
     
     // Update html lang attribute
     document.documentElement.lang = lang;
+
+    // Update language-specific CV link
+    updateCvLink(lang);
+}
+
+function updateCvLink(lang) {
+    const cvLinks = document.querySelectorAll('[data-cv-link]');
+    if (cvLinks.length === 0) return;
+
+    const cvByLanguage = {
+        en: 'assets/CV/Martin_Merino_CV.docx.pdf',
+        es: 'assets/CV/Martin_Merino_CV%20ESP.docx.pdf'
+    };
+
+    const targetUrl = cvByLanguage[lang] || cvByLanguage.en;
+    cvLinks.forEach(link => {
+        link.href = targetUrl;
+    });
 }
 
 /* ==========================================
