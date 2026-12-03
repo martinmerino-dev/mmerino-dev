@@ -1193,3 +1193,323 @@ section {
         height: 24px;
     }
 }
+
+/* ==========================================
+   v3.0: Featured project, Skills, accessibility
+   ========================================== */
+
+/* Skip link and keyboard focus */
+.skip-link {
+    position: absolute;
+    left: 16px;
+    top: -60px;
+    z-index: 3000;
+    padding: 10px 16px;
+    background: var(--accent);
+    color: var(--bg-primary);
+    border-radius: var(--border-radius-sm);
+    font-weight: 600;
+    transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+    top: 12px;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+/* the expand control is now a <button>: reset its native styling */
+.project-image .expand-icon {
+    padding: 0;
+    color: white;
+    font: inherit;
+}
+
+.project-image .expand-icon:focus-visible {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+.project-carousel:focus-within .carousel-btn {
+    opacity: 1;
+}
+
+/* Project context line (company · location) */
+.project-context {
+    font-size: 0.8125rem;
+    color: var(--text-tertiary);
+    margin-top: -6px;
+}
+
+/* Private repository note */
+.project-link--private {
+    color: var(--text-tertiary);
+    cursor: default;
+}
+
+.project-link--private:hover {
+    color: var(--text-tertiary);
+}
+
+/* Featured project */
+.project-featured:hover {
+    transform: none;
+}
+
+.featured-top {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.project-carousel--wide {
+    aspect-ratio: 1600 / 745;
+}
+
+.project-carousel--wide .carousel-slide {
+    object-fit: contain;
+}
+
+.featured-intro {
+    padding: 24px;
+    gap: 14px;
+}
+
+.featured-tagline {
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    color: var(--accent);
+    letter-spacing: 0.2px;
+}
+
+.featured-title {
+    font-size: 1.5rem;
+    line-height: 1.3;
+}
+
+.featured-summary {
+    font-size: 0.9375rem;
+    color: var(--text-primary);
+    line-height: 1.65;
+}
+
+.featured-note {
+    font-size: 0.8125rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    padding-left: 12px;
+    border-left: 2px solid var(--border-hover);
+}
+
+.featured-body {
+    padding: 24px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.featured-subheading {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* RAG pipeline */
+.pipeline {
+    list-style: none;
+    counter-reset: step;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-top: -12px;
+}
+
+.pipeline-step {
+    counter-increment: step;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 16px 16px 16px 56px;
+    background: var(--bg-tertiary);
+    border: 1px solid var(--border);
+    border-radius: var(--border-radius-sm);
+}
+
+.pipeline-step::before {
+    content: counter(step, decimal-leading-zero);
+    position: absolute;
+    left: 16px;
+    top: 16px;
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: var(--accent);
+}
+
+.pipeline-name {
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.pipeline-desc {
+    font-size: 0.8125rem;
+    color: var(--text-secondary);
+    line-height: 1.55;
+}
+
+.featured-columns {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+.featured-columns .project-results {
+    gap: 6px;
+}
+
+.featured-columns .project-results li {
+    line-height: 1.5;
+}
+
+@media (min-width: 640px) {
+    .pipeline {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 992px) {
+    .featured-top {
+        grid-template-columns: 7fr 5fr;
+        align-items: center;
+    }
+
+    .project-carousel--wide {
+        border-right: 1px solid var(--border);
+    }
+
+    .featured-intro {
+        padding: 28px;
+    }
+
+    .featured-body {
+        padding: 28px;
+    }
+
+    .pipeline {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .featured-columns {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 32px;
+    }
+}
+
+/* Skills */
+.skills {
+    background: var(--bg-primary);
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.skill-group {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--border-radius);
+    padding: 20px;
+}
+
+.skill-group-title {
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 12px;
+}
+
+.skill-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+@media (min-width: 640px) {
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 992px) {
+    .skills-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* Contact sits after Skills now: alternate the background */
+.contact {
+    background: var(--bg-secondary);
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+/* Mobile navigation: five links plus the language toggle */
+@media (max-width: 768px) {
+    .nav-menu {
+        max-width: calc(100% - 112px);
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+
+    .nav-menu::-webkit-scrollbar {
+        display: none;
+    }
+
+    .nav-link {
+        white-space: nowrap;
+        display: block;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-menu {
+        gap: 0;
+    }
+
+    .nav-link {
+        padding: 8px 8px;
+    }
+}
+
+@media (max-width: 420px) {
+    /* the hero is the top of the page, so "About" is the one link to drop */
+    .nav-menu li:first-child {
+        display: none;
+    }
+}
