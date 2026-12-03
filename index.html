@@ -3,23 +3,58 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Martin Merino</title>
-    <meta name="description" content="Full-Stack Developer specializing in web applications, SaaS platforms, data analytics, and automation systems.">
-    
+    <title>Martin Merino — Software Engineer | AI &amp; Backend Systems</title>
+    <meta name="description" content="Martin Merino, Software Engineer focused on AI and backend systems. Builder of NexaKnow, a secure enterprise AI copilot with a custom Retrieval-Augmented Generation (RAG) pipeline built with Python, FastAPI, PostgreSQL and pgvector.">
+    <meta name="author" content="Martin Merino">
+    <meta name="theme-color" content="#0a0a0b">
+    <link rel="canonical" href="https://mmerinodev.com/">
+
+    <!-- Open Graph / social preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mmerinodev.com/">
+    <meta property="og:site_name" content="mmerinodev">
+    <meta property="og:title" content="Martin Merino — Software Engineer | AI &amp; Backend Systems">
+    <meta property="og:description" content="Building software solutions, intelligent systems and AI-powered applications. Featured: NexaKnow, a secure enterprise AI copilot with a RAG pipeline built from scratch.">
+    <meta property="og:image" content="https://mmerinodev.com/assets/projects/Software/NexaKnow/01-copilot-cited-answer.webp">
+    <meta property="og:image:alt" content="NexaKnow Copilot answering a question with a cited source document">
+    <meta property="og:locale" content="en_AU">
+    <meta property="og:locale:alternate" content="es_CL">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Martin Merino — Software Engineer | AI &amp; Backend Systems">
+    <meta name="twitter:description" content="Building software solutions, intelligent systems and AI-powered applications.">
+    <meta name="twitter:image" content="https://mmerinodev.com/assets/projects/Software/NexaKnow/01-copilot-cited-answer.webp">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Martin Merino",
+        "jobTitle": "Software Engineer",
+        "url": "https://mmerinodev.com/",
+        "sameAs": [
+            "https://github.com/martinmerino-dev",
+            "https://linkedin.com/in/martin-merinop"
+        ],
+        "knowsAbout": ["Software Engineering", "Backend Engineering", "AI Engineering", "Retrieval-Augmented Generation", "Python", "FastAPI", "PostgreSQL", "TypeScript", "React"]
+    }
+    </script>
+
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    
+
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    
+
     <!-- Styles -->
-    <link rel="stylesheet" href="styles.css?v=2.1">
+    <link rel="stylesheet" href="styles.css?v=3.1">
 </head>
 <body>
+    <a href="#projects" class="skip-link" data-i18n="skip_link">Skip to projects</a>
+
     <!-- Navigation -->
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Main">
         <div class="nav-container">
             <a href="#" class="nav-logo">
                 <span class="logo-text"></span>
@@ -27,13 +62,14 @@
             <ul class="nav-menu">
                 <li><a href="#hero" class="nav-link" data-i18n="nav_about">About</a></li>
                 <li><a href="#projects" class="nav-link" data-i18n="nav_projects">Projects</a></li>
+                <li><a href="#skills" class="nav-link" data-i18n="nav_skills">Skills</a></li>
                 <li><a href="#contact" class="nav-link" data-i18n="nav_contact">Contact</a></li>
-                <li><a href="assets/CV/Martin_Merino_CV.docx.pdf" class="nav-link" data-cv-link target="_blank" rel="noopener noreferrer" data-i18n="nav_cv">CV</a></li>
+                <li><a href="assets/CV/Martin_Merino_CV_EN_2026-12.pdf" class="nav-link" data-cv-link target="_blank" rel="noopener noreferrer" data-i18n="nav_cv">CV</a></li>
             </ul>
             <div class="nav-actions">
-                <div class="lang-toggle">
-                    <button class="lang-btn active" data-lang="en">EN</button>
-                    <button class="lang-btn" data-lang="es">ES</button>
+                <div class="lang-toggle" role="group" aria-label="Language">
+                    <button class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+                    <button class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
                 </div>
             </div>
             <button class="nav-toggle" aria-label="Toggle menu">
@@ -44,16 +80,15 @@
         </div>
     </nav>
 
+    <main>
     <!-- Hero Section -->
     <section id="hero" class="hero">
         <div class="container">
             <div class="hero-content">
-                <p class="hero-greeting"></p>
                 <h1 class="hero-title">Martin Merino</h1>
-                <h2 class="hero-subtitle" data-i18n="hero_subtitle">Full-Stack Developer</h2>
+                <p class="hero-subtitle" data-i18n="hero_subtitle">Software Engineer | AI &amp; Backend Systems</p>
                 <p class="hero-description" data-i18n="hero_description">
-                    Passionate about building modern web applications, SaaS platforms, and data-driven solutions. 
-                    I focus on clean code, performance, and real-world impact.
+                    Building software solutions, intelligent systems and AI-powered applications, from backend architecture and databases to custom RAG pipelines, security and testing.
                 </p>
                 <div class="hero-actions">
                     <a href="#projects" class="btn btn-primary" data-i18n="btn_view_projects">View Projects</a>
@@ -61,17 +96,17 @@
                 </div>
                 <div class="hero-socials">
                     <a href="https://github.com/martinmerino-dev" class="social-link" aria-label="GitHub" target="_blank" rel="noopener">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                             <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
                         </svg>
                     </a>
                     <a href="https://linkedin.com/in/martin-merinop" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                             <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
                         </svg>
                     </a>
                     <a href="mailto:martinmerinopalacios@outlook.com" class="social-link" aria-label="Email">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                             <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
                             <polyline points="22,6 12,13 2,6"></polyline>
                         </svg>
@@ -85,71 +120,184 @@
     <section id="projects" class="projects">
         <div class="container">
             <h2 class="section-title" data-i18n="projects_title">Projects</h2>
-            
+
             <!-- Software Development Category -->
             <div class="project-category">
                 <h3 class="category-title" data-i18n="category_software">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                         <polyline points="16 18 22 12 16 6"></polyline>
                         <polyline points="8 6 2 12 8 18"></polyline>
                     </svg>
                     Software Development
                 </h3>
-                <div class="projects-grid">
-                    <!-- Project: Warehouse Inventory System -->
-                    <article class="project-card">
-                        <div class="project-image project-carousel" data-carousel>
+                <div class="projects-stack">
+                <!-- Project: NexaKnow -->
+                <article class="project-card project-card--wide" aria-labelledby="nexaknow-title">
+                    <div class="featured-top">
+                        <div class="project-image project-carousel project-carousel--wide" data-carousel>
                             <div class="carousel-container">
                                 <div class="carousel-slides">
-                                    <img src="assets/projects/Software/W.I.M.S%20Inservio%20Home/Dashboard.png" alt="Dashboard" class="carousel-slide active">
-                                    <img src="assets/projects/Software/W.I.M.S%20Inservio%20Home/Inventory.png" alt="Inventory" class="carousel-slide">
-                                    <img src="assets/projects/Software/W.I.M.S%20Inservio%20Home/Orders.png" alt="Orders" class="carousel-slide">
-                                    <img src="assets/projects/Software/W.I.M.S%20Inservio%20Home/Reports.png" alt="Reports" class="carousel-slide">
-                                    <img src="assets/projects/Software/W.I.M.S%20Inservio%20Home/Add%20item.png" alt="Add Item" class="carousel-slide">
+                                    <img src="assets/projects/Software/NexaKnow/01-copilot-cited-answer.webp" srcset="assets/projects/Software/NexaKnow/01-copilot-cited-answer-800.webp 800w, assets/projects/Software/NexaKnow/01-copilot-cited-answer.webp 1600w" sizes="(min-width: 1100px) 620px, (min-width: 992px) 55vw, 100vw" width="1600" height="744" alt="NexaKnow Copilot answering a question about a procedure, with a numbered citation linking to page 4 of the source document" class="carousel-slide active" decoding="async" data-i18n-alt="alt_nk1">
+                                    <img src="assets/projects/Software/NexaKnow/02-dashboard.webp" srcset="assets/projects/Software/NexaKnow/02-dashboard-800.webp 800w, assets/projects/Software/NexaKnow/02-dashboard.webp 1600w" sizes="(min-width: 1100px) 620px, (min-width: 992px) 55vw, 100vw" width="1600" height="737" alt="NexaKnow dashboard showing accessible documents, approval status and recently added files" class="carousel-slide" loading="lazy" decoding="async" data-i18n-alt="alt_nk2">
+                                    <img src="assets/projects/Software/NexaKnow/03-knowledge-base.webp" srcset="assets/projects/Software/NexaKnow/03-knowledge-base-800.webp 800w, assets/projects/Software/NexaKnow/03-knowledge-base.webp 1600w" sizes="(min-width: 1100px) 620px, (min-width: 992px) 55vw, 100vw" width="1600" height="746" alt="NexaKnow knowledge base listing approved documents by department, available to the Copilot" class="carousel-slide" loading="lazy" decoding="async" data-i18n-alt="alt_nk3">
+                                    <img src="assets/projects/Software/NexaKnow/04-upload-access-rules.webp" srcset="assets/projects/Software/NexaKnow/04-upload-access-rules-800.webp 800w, assets/projects/Software/NexaKnow/04-upload-access-rules.webp 1600w" sizes="(min-width: 1100px) 620px, (min-width: 992px) 55vw, 100vw" width="1600" height="749" alt="NexaKnow document upload form with malware scanning notice and deny-by-default access rules" class="carousel-slide" loading="lazy" decoding="async" data-i18n-alt="alt_nk4">
+                                    <img src="assets/projects/Software/NexaKnow/05-audit-log.webp" srcset="assets/projects/Software/NexaKnow/05-audit-log-800.webp 800w, assets/projects/Software/NexaKnow/05-audit-log.webp 1600w" sizes="(min-width: 1100px) 620px, (min-width: 992px) 55vw, 100vw" width="1600" height="740" alt="NexaKnow audit log with filters by outcome, action, period, person and department" class="carousel-slide" loading="lazy" decoding="async" data-i18n-alt="alt_nk5">
                                 </div>
-                                <button class="carousel-btn carousel-prev" aria-label="Previous">
-                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <button class="carousel-btn carousel-prev" aria-label="Previous screenshot">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                                         <polyline points="15 18 9 12 15 6"></polyline>
                                     </svg>
                                 </button>
-                                <button class="carousel-btn carousel-next" aria-label="Next">
-                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <button class="carousel-btn carousel-next" aria-label="Next screenshot">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                                         <polyline points="9 6 15 12 9 18"></polyline>
                                     </svg>
                                 </button>
                                 <div class="carousel-dots"></div>
                             </div>
                         </div>
-                        <div class="project-content">
-                            <h4 class="project-title" data-i18n="proj1_title">Warehouse Inventory System || Inservio Home || Sydney Australia</h4>
+
+                        <div class="project-content featured-intro">
+                            <p class="featured-tagline" data-i18n="nk_tagline">Built from scratch. Engineered for enterprise.</p>
+                            <h4 class="project-title featured-title" id="nexaknow-title" data-i18n="nk_title">NexaKnow — Secure Enterprise AI Copilot</h4>
+                            <p class="featured-summary" data-i18n="nk_summary">An enterprise AI copilot that answers questions from internal company documents, grounded in and citing only the documents each user is permitted to read. I designed and developed its Retrieval-Augmented Generation (RAG) pipeline from scratch.</p>
+                            <p class="featured-note" data-i18n="nk_note">Gemini 3.5 Flash-Lite writes the answers and Gemini Embedding 2 turns documents into vectors. Document processing, chunking, retrieval, ranking, permission filtering and answer validation are custom implementations.</p>
+                            <div class="project-tech" aria-label="Technologies">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">FastAPI</span>
+                                <span class="tech-tag">PostgreSQL</span>
+                                <span class="tech-tag">pgvector</span>
+                                <span class="tech-tag">SQLAlchemy</span>
+                                <span class="tech-tag">Gemini API</span>
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">TypeScript</span>
+                                <span class="tech-tag">Docker</span>
+                                <span class="tech-tag">pytest</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="featured-body">
+                        <h5 class="featured-subheading" data-i18n="nk_pipeline_title">How the RAG pipeline works</h5>
+                        <ol class="pipeline">
+                            <li class="pipeline-step">
+                                <span class="pipeline-name" data-i18n="nk_step1_name">Ingest</span>
+                                <span class="pipeline-desc" data-i18n="nk_step1_desc">Text extracted from PDF, DOCX, XLSX, PPTX, TXT and CSV, keeping page, section, sheet and slide locations for citations.</span>
+                            </li>
+                            <li class="pipeline-step">
+                                <span class="pipeline-name" data-i18n="nk_step2_name">Chunk</span>
+                                <span class="pipeline-desc" data-i18n="nk_step2_desc">Heading-aware chunking: numbered headings stay with their content, even across PDF page breaks.</span>
+                            </li>
+                            <li class="pipeline-step">
+                                <span class="pipeline-name" data-i18n="nk_step3_name">Index</span>
+                                <span class="pipeline-desc" data-i18n="nk_step3_desc">Embeddings stored in PostgreSQL with pgvector, alongside a full-text index of each chunk.</span>
+                            </li>
+                            <li class="pipeline-step">
+                                <span class="pipeline-name" data-i18n="nk_step4_name">Retrieve</span>
+                                <span class="pipeline-desc" data-i18n="nk_step4_desc">Hybrid search over authorised documents only: vector similarity plus full-text matching of exact codes, merged with Reciprocal Rank Fusion.</span>
+                            </li>
+                            <li class="pipeline-step">
+                                <span class="pipeline-name" data-i18n="nk_step5_name">Rank</span>
+                                <span class="pipeline-desc" data-i18n="nk_step5_desc">Evidence threshold, then exact code matches first and similarity next. Follow-ups are also searched with the previous question, discounted so an old topic does not crowd out the new one.</span>
+                            </li>
+                            <li class="pipeline-step">
+                                <span class="pipeline-name" data-i18n="nk_step6_name">Answer &amp; validate</span>
+                                <span class="pipeline-desc" data-i18n="nk_step6_desc">The LLM answers from numbered sources, treated as untrusted input. Every cited figure, code and quoted passage is checked against its source, or the answer is refused.</span>
+                            </li>
+                        </ol>
+
+                        <div class="featured-columns">
+                            <div class="project-meta">
+                                <span class="project-label" data-i18n="nk_security_label">Enterprise security</span>
+                                <ul class="project-results">
+                                    <li data-i18n="nk_security1">Deny-by-default document access rules by role, department or user, where a deny always overrides an allow</li>
+                                    <li data-i18n="nk_security2">Permissions re-checked inside the retrieval query, and answers hidden once a source document is no longer accessible</li>
+                                    <li data-i18n="nk_security3">Clerk authentication with role-based access control (super admin, manager, employee)</li>
+                                    <li data-i18n="nk_security4">Audit log of sensitive actions, including refused ones, with CSV and Excel export</li>
+                                    <li data-i18n="nk_security5">Upload validation and ClamAV malware scanning</li>
+                                </ul>
+                            </div>
+                            <div class="project-meta">
+                                <span class="project-label" data-i18n="nk_quality_label">Quality engineering</span>
+                                <ul class="project-results">
+                                    <li data-i18n="nk_quality1">700+ automated backend tests (pytest)</li>
+                                    <li data-i18n="nk_quality2">Tests for chunking, hybrid retrieval, ranking, conversation history and citation validation</li>
+                                    <li data-i18n="nk_quality3">Ports-and-adapters architecture, with the LLM and embedding providers behind interfaces</li>
+                                    <li data-i18n="nk_quality4">Design decisions documented as Architecture Decision Records</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <p class="project-link project-link--private">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                            </svg>
+                            <span data-i18n="private_repo">Private repository. Code walkthrough available on request.</span>
+                        </p>
+                    </div>
+                </article>
+
+                    <!-- Project: Warehouse Inventory System -->
+                    <article class="project-card project-card--wide">
+                        <div class="featured-top">
+                        <div class="project-image project-carousel project-carousel--wide" data-carousel>
+                            <div class="carousel-container">
+                                <div class="carousel-slides">
+                                    <img src="assets/projects/Software/W.I.M.S%20Inservio%20Home/Dashboard.png" width="1886" height="932" alt="Warehouse inventory dashboard" class="carousel-slide active" loading="lazy" decoding="async" data-i18n-alt="alt_wims1">
+                                    <img src="assets/projects/Software/W.I.M.S%20Inservio%20Home/Inventory.png" width="1893" height="845" alt="Inventory list with stock levels" class="carousel-slide" loading="lazy" decoding="async" data-i18n-alt="alt_wims2">
+                                    <img src="assets/projects/Software/W.I.M.S%20Inservio%20Home/Orders.png" width="1905" height="937" alt="Order tracking screen" class="carousel-slide" loading="lazy" decoding="async" data-i18n-alt="alt_wims3">
+                                    <img src="assets/projects/Software/W.I.M.S%20Inservio%20Home/Reports.png" width="1901" height="941" alt="Operational reports screen" class="carousel-slide" loading="lazy" decoding="async" data-i18n-alt="alt_wims4">
+                                    <img src="assets/projects/Software/W.I.M.S%20Inservio%20Home/Add%20item.png" width="649" height="763" alt="Add inventory item form" class="carousel-slide" loading="lazy" decoding="async" data-i18n-alt="alt_wims5">
+                                </div>
+                                <button class="carousel-btn carousel-prev" aria-label="Previous screenshot">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                        <polyline points="15 18 9 12 15 6"></polyline>
+                                    </svg>
+                                </button>
+                                <button class="carousel-btn carousel-next" aria-label="Next screenshot">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                        <polyline points="9 6 15 12 9 18"></polyline>
+                                    </svg>
+                                </button>
+                                <div class="carousel-dots"></div>
+                            </div>
+                        </div>
+                        <div class="project-content featured-intro">
+                            <h4 class="project-title" data-i18n="proj1_title">Warehouse Inventory Management System</h4>
+                            <p class="project-context" data-i18n="proj1_context">Inservio Home · Sydney, Australia</p>
                             <div class="project-meta">
                                 <span class="project-label" data-i18n="label_problem">Problem:</span>
-                                <p data-i18n="proj1_problem">Replacing manual Excel-based inventory tracking with a dynamic software system that enables real-time stock monitoring, order tracking, and automated low-stock alerts.</p>
+                                <p data-i18n="proj1_problem">Replacing manual Excel-based inventory tracking in a pharmaceutical cold-chain warehouse with software that enables real-time stock monitoring, order tracking and low-stock alerts.</p>
                             </div>
                             <div class="project-meta">
                                 <span class="project-label" data-i18n="label_approach">Approach:</span>
-                                <p data-i18n="proj1_approach">Full-stack app with auth, role-based access, stock management, and reporting features.</p>
+                                <p data-i18n="proj1_approach">Full-stack TypeScript application: React front end, Express REST API, SQLite with Drizzle ORM, and session authentication with role-based permissions.</p>
                             </div>
                             <div class="project-meta">
                                 <span class="project-label" data-i18n="label_results">Results:</span>
                                 <ul class="project-results">
                                     <li data-i18n="proj1_result1">Real-time tracking</li>
                                     <li data-i18n="proj1_result2">Weekly reports</li>
-                                    <li data-i18n="proj1_result3">Admin system</li>
+                                    <li data-i18n="proj1_result3">Role-based admin system</li>
                                 </ul>
                             </div>
-                            <div class="project-tech">
-                                <span class="tech-tag">Node.js</span>
-                                <span class="tech-tag">React</span>
+                            <div class="project-tech" aria-label="Technologies">
                                 <span class="tech-tag">TypeScript</span>
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">Express</span>
                                 <span class="tech-tag">SQLite</span>
+                                <span class="tech-tag">Drizzle ORM</span>
                             </div>
-                            <a href="https://github.com/martinmerino-dev/warehouse-inventory-system" class="project-link" target="_blank" rel="noopener">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-                                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                            <p class="project-link project-link--private">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
                                 </svg>
-                                <span data-i18n="btn_view_code">View Code</span>
-                            </a>
+                                <span data-i18n="private_repo">Private repository. Code walkthrough available on request.</span>
+                            </p>
+                        </div>
                         </div>
                     </article>
                 </div>
@@ -158,20 +306,21 @@
             <!-- ML & Data Category -->
             <div class="project-category">
                 <h3 class="category-title" data-i18n="category_ml">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                         <line x1="18" y1="20" x2="18" y2="10"></line>
                         <line x1="12" y1="20" x2="12" y2="4"></line>
                         <line x1="6" y1="20" x2="6" y2="14"></line>
                     </svg>
                     ML & Data
                 </h3>
-                <div class="projects-grid">
+                <div class="projects-stack">
                     <!-- Project: Soil Fertility Prediction -->
-                    <article class="project-card">
+                    <article class="project-card project-card--wide">
+                        <div class="featured-top">
                         <div class="project-image">
-                            <img src="assets/projects/ML%20%26%20Data%20Analysis/2025/Soil%20Fertility%20Prediction/Feature%20Importance.png" alt="Soil Fertility Feature Importance">
+                            <img src="assets/projects/ML%20%26%20Data%20Analysis/2025/Soil%20Fertility%20Prediction/Feature%20Importance.png" width="825" height="547" alt="Feature importance chart for the soil fertility model" loading="lazy" decoding="async" data-i18n-alt="alt_soil">
                         </div>
-                        <div class="project-content">
+                        <div class="project-content featured-intro">
                             <h4 class="project-title" data-i18n="proj2_title">Soil Fertility Prediction</h4>
                             <div class="project-meta">
                                 <span class="project-label" data-i18n="label_problem">Problem:</span>
@@ -189,26 +338,28 @@
                                     <li data-i18n="proj2_result3">Key: N, P, pH, Cu</li>
                                 </ul>
                             </div>
-                            <div class="project-tech">
+                            <div class="project-tech" aria-label="Technologies">
                                 <span class="tech-tag">Python</span>
                                 <span class="tech-tag">Scikit-learn</span>
                                 <span class="tech-tag">Random Forest</span>
                             </div>
                             <a href="https://github.com/martinmerino-dev/soil-fertility-ml" class="project-link" target="_blank" rel="noopener">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                                     <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
                                 </svg>
                                 <span data-i18n="btn_view_code">View Code</span>
                             </a>
                         </div>
+                        </div>
                     </article>
 
                     <!-- Project: Time Series Forecasting -->
-                    <article class="project-card">
+                    <article class="project-card project-card--wide">
+                        <div class="featured-top">
                         <div class="project-image">
-                            <img src="assets/projects/ML%20%26%20Data%20Analysis/2025/Time%20Series%20Forescasting%20Analysis/Naive%20Forecasting.png" alt="Time Series Naive Forecasting">
+                            <img src="assets/projects/ML%20%26%20Data%20Analysis/2025/Time%20Series%20Forescasting%20Analysis/Naive%20Forecasting.png" width="996" height="547" alt="Naive forecast compared with actual time series values" loading="lazy" decoding="async" data-i18n-alt="alt_ts">
                         </div>
-                        <div class="project-content">
+                        <div class="project-content featured-intro">
                             <h4 class="project-title" data-i18n="proj3_title">Time Series Forecasting</h4>
                             <div class="project-meta">
                                 <span class="project-label" data-i18n="label_problem">Problem:</span>
@@ -226,22 +377,114 @@
                                     <li data-i18n="proj3_result3">Visual trend analysis</li>
                                 </ul>
                             </div>
-                            <div class="project-tech">
+                            <div class="project-tech" aria-label="Technologies">
                                 <span class="tech-tag">Python</span>
                                 <span class="tech-tag">Pandas</span>
                                 <span class="tech-tag">Matplotlib</span>
                             </div>
                             <a href="https://github.com/martinmerino-dev/time-series-forecasting" class="project-link" target="_blank" rel="noopener">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                                     <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
                                 </svg>
                                 <span data-i18n="btn_view_code">View Code</span>
                             </a>
                         </div>
+                        </div>
                     </article>
                 </div>
             </div>
 
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title" data-i18n="skills_title">My Skills</h2>
+            <p class="section-subtitle" data-i18n="skills_subtitle">Technologies and practices used in my projects</p>
+            <div class="skills-grid">
+                <div class="skill-group">
+                    <h3 class="skill-group-title" data-i18n="skills_languages">Programming Languages</h3>
+                    <ul class="skill-list">
+                        <li class="tech-tag">Python</li>
+                        <li class="tech-tag">TypeScript</li>
+                        <li class="tech-tag">JavaScript</li>
+                        <li class="tech-tag">SQL</li>
+                    </ul>
+                </div>
+                <div class="skill-group">
+                    <h3 class="skill-group-title" data-i18n="skills_backend">Backend Engineering</h3>
+                    <ul class="skill-list">
+                        <li class="tech-tag">FastAPI</li>
+                        <li class="tech-tag">Node.js</li>
+                        <li class="tech-tag">Express</li>
+                        <li class="tech-tag">REST APIs</li>
+                        <li class="tech-tag">SQLAlchemy</li>
+                        <li class="tech-tag">Alembic</li>
+                    </ul>
+                </div>
+                <div class="skill-group">
+                    <h3 class="skill-group-title" data-i18n="skills_ai">AI Engineering</h3>
+                    <ul class="skill-list">
+                        <li class="tech-tag" data-i18n="skill_rag">Retrieval-Augmented Generation (RAG)</li>
+                        <li class="tech-tag" data-i18n="skill_llm">LLM Integration</li>
+                        <li class="tech-tag">Gemini API</li>
+                        <li class="tech-tag">OpenAI API</li>
+                        <li class="tech-tag" data-i18n="skill_semantic">Semantic &amp; Vector Search</li>
+                        <li class="tech-tag" data-i18n="skill_hybrid">Hybrid Search</li>
+                        <li class="tech-tag" data-i18n="skill_prompt">Prompt Engineering</li>
+                        <li class="tech-tag" data-i18n="skill_docproc">Document Processing</li>
+                    </ul>
+                </div>
+                <div class="skill-group">
+                    <h3 class="skill-group-title" data-i18n="skills_databases">Databases</h3>
+                    <ul class="skill-list">
+                        <li class="tech-tag">PostgreSQL</li>
+                        <li class="tech-tag">pgvector</li>
+                        <li class="tech-tag">SQLite</li>
+                        <li class="tech-tag">MySQL</li>
+                        <li class="tech-tag">Drizzle ORM</li>
+                    </ul>
+                </div>
+                <div class="skill-group">
+                    <h3 class="skill-group-title" data-i18n="skills_frontend">Frontend Engineering</h3>
+                    <ul class="skill-list">
+                        <li class="tech-tag">React</li>
+                        <li class="tech-tag">HTML</li>
+                        <li class="tech-tag">CSS</li>
+                        <li class="tech-tag">Tailwind CSS</li>
+                        <li class="tech-tag">Vite</li>
+                    </ul>
+                </div>
+                <div class="skill-group">
+                    <h3 class="skill-group-title" data-i18n="skills_tools">Infrastructure &amp; Tools</h3>
+                    <ul class="skill-list">
+                        <li class="tech-tag">Docker</li>
+                        <li class="tech-tag">Git</li>
+                        <li class="tech-tag">GitHub</li>
+                        <li class="tech-tag">AWS (EC2, S3, IAM)</li>
+                    </ul>
+                </div>
+                <div class="skill-group">
+                    <h3 class="skill-group-title" data-i18n="skills_se">Software Engineering</h3>
+                    <ul class="skill-list">
+                        <li class="tech-tag" data-i18n="skill_api">API Design</li>
+                        <li class="tech-tag" data-i18n="skill_arch">Ports &amp; Adapters Architecture</li>
+                        <li class="tech-tag" data-i18n="skill_auth">Authentication &amp; Authorization</li>
+                        <li class="tech-tag">RBAC</li>
+                        <li class="tech-tag" data-i18n="skill_testing">Automated Testing (pytest)</li>
+                        <li class="tech-tag" data-i18n="skill_secure">Secure Application Development</li>
+                    </ul>
+                </div>
+                <div class="skill-group">
+                    <h3 class="skill-group-title" data-i18n="skills_data">Data &amp; Machine Learning</h3>
+                    <ul class="skill-list">
+                        <li class="tech-tag">Pandas</li>
+                        <li class="tech-tag">Scikit-learn</li>
+                        <li class="tech-tag">Matplotlib</li>
+                    </ul>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -252,37 +495,36 @@
             <p class="section-subtitle" data-i18n="contact_subtitle">Let's work together</p>
             <div class="contact-content">
                 <p class="contact-text" data-i18n="contact_text">
-                    I'm always open to discussing new projects, opportunities, or collaborations.
-                    Feel free to reach out!
+                    I'm open to Software Engineering, AI Engineering and Backend Engineering opportunities in Australia, Chile, Europe or remote. Feel free to reach out!
                 </p>
                 <div class="contact-links">
                     <a href="https://github.com/martinmerino-dev" class="contact-item" target="_blank" rel="noopener">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                             <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
                         </svg>
                         <span>GitHub</span>
                     </a>
                     <a href="https://linkedin.com/in/martin-merinop" class="contact-item" target="_blank" rel="noopener">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                             <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
                         </svg>
                         <span>LinkedIn</span>
                     </a>
                     <a href="mailto:martinmerinopalacios@outlook.com" class="contact-item">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                             <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
                             <polyline points="22,6 12,13 2,6"></polyline>
                         </svg>
                         <span>Email</span>
                     </a>
                     <a href="tel:+61433600039" class="contact-item">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                             <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
                         </svg>
                         <span>+61 433 600 039</span>
                     </a>
-                    <a href="assets/CV/Martin_Merino_CV.docx.pdf" class="contact-item contact-item-cv" data-cv-link target="_blank" rel="noopener noreferrer">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <a href="assets/CV/Martin_Merino_CV_EN_2026-12.pdf" class="contact-item contact-item-cv" data-cv-link target="_blank" rel="noopener noreferrer">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                             <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
                             <polyline points="14 2 14 8 20 8"></polyline>
                             <line x1="16" y1="13" x2="8" y2="13"></line>
@@ -295,6 +537,7 @@
             </div>
         </div>
     </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
@@ -303,6 +546,6 @@
         </div>
     </footer>
 
-    <script src="script.js?v=2.1"></script>
+    <script src="script.js?v=3.1"></script>
 </body>
 </html>
