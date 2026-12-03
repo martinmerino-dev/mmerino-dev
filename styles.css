@@ -1255,8 +1255,14 @@ button:focus-visible {
     color: var(--text-tertiary);
 }
 
-/* Featured project */
-.project-featured:hover {
+/* Wide project cards: screenshots left, text right on desktop */
+.projects-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.project-card--wide:hover {
     transform: none;
 }
 
@@ -1391,7 +1397,7 @@ button:focus-visible {
         align-items: center;
     }
 
-    .project-carousel--wide {
+    .featured-top > .project-image {
         border-right: 1px solid var(--border);
     }
 
@@ -1512,4 +1518,13 @@ button:focus-visible {
     .nav-menu li:first-child {
         display: none;
     }
+}
+
+/* charts in wide cards are shown whole, on their own white background */
+.featured-top > .project-image:not(.project-carousel) {
+    background: #ffffff;
+}
+
+.featured-top > .project-image:not(.project-carousel) img {
+    object-fit: contain;
 }

@@ -35,7 +35,6 @@ const translations = {
 
         // Projects
         projects_title: 'Projects',
-        category_featured: 'Featured Project',
         category_software: 'Software Development',
         category_ml: 'ML & Data',
         label_problem: 'Problem:',
@@ -47,8 +46,8 @@ const translations = {
         // Featured: NexaKnow
         nk_tagline: 'Built from scratch. Engineered for enterprise.',
         nk_title: 'NexaKnow — Secure Enterprise AI Copilot',
-        nk_summary: 'An enterprise AI copilot that answers questions from internal company documents, grounded in and citing only the documents each user is permitted to read. I designed and developed its Retrieval-Augmented Generation (RAG) pipeline from scratch, without LangChain or LlamaIndex.',
-        nk_note: 'OpenAI models provide the embeddings and text generation. Document processing, chunking, retrieval, ranking, permission filtering and answer validation are custom implementations.',
+        nk_summary: 'An enterprise AI copilot that answers questions from internal company documents, grounded in and citing only the documents each user is permitted to read. I designed and developed its Retrieval-Augmented Generation (RAG) pipeline from scratch.',
+        nk_note: 'Gemini 3.5 Flash-Lite writes the answers and Gemini Embedding 2 turns documents into vectors. Document processing, chunking, retrieval, ranking, permission filtering and answer validation are custom implementations.',
         nk_pipeline_title: 'How the RAG pipeline works',
         nk_step1_name: 'Ingest',
         nk_step1_desc: 'Text extracted from PDF, DOCX, XLSX, PPTX, TXT and CSV, keeping page, section, sheet and slide locations for citations.',
@@ -168,7 +167,6 @@ const translations = {
 
         // Projects
         projects_title: 'Proyectos',
-        category_featured: 'Proyecto Destacado',
         category_software: 'Desarrollo de Software',
         category_ml: 'ML & Datos',
         label_problem: 'Problema:',
@@ -180,8 +178,8 @@ const translations = {
         // Featured: NexaKnow
         nk_tagline: 'Construido desde cero. Diseñado para la empresa.',
         nk_title: 'NexaKnow — Copiloto de IA Empresarial Seguro',
-        nk_summary: 'Un copiloto de IA empresarial que responde preguntas a partir de documentos internos de la empresa, basándose y citando solo los documentos que cada usuario tiene permiso para leer. Diseñé y desarrollé su pipeline de Generación Aumentada por Recuperación (RAG) desde cero, sin LangChain ni LlamaIndex.',
-        nk_note: 'Los modelos de OpenAI proveen los embeddings y la generación de texto. El procesamiento de documentos, el chunking, la recuperación, el ranking, el filtrado por permisos y la validación de respuestas son implementaciones propias.',
+        nk_summary: 'Un copiloto de IA empresarial que responde preguntas a partir de documentos internos de la empresa, basándose y citando solo los documentos que cada usuario tiene permiso para leer. Diseñé y desarrollé su pipeline de Generación Aumentada por Recuperación (RAG) desde cero.',
+        nk_note: 'Gemini 3.5 Flash-Lite redacta las respuestas y Gemini Embedding 2 convierte los documentos en vectores. El procesamiento de documentos, el chunking, la recuperación, el ranking, el filtrado por permisos y la validación de respuestas son implementaciones propias.',
         nk_pipeline_title: 'Cómo funciona el pipeline RAG',
         nk_step1_name: 'Ingesta',
         nk_step1_desc: 'Extracción de texto de PDF, DOCX, XLSX, PPTX, TXT y CSV, conservando página, sección, hoja y diapositiva para las citas.',

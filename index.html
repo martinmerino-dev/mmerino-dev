@@ -48,7 +48,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
     <!-- Styles -->
-    <link rel="stylesheet" href="styles.css?v=3.0">
+    <link rel="stylesheet" href="styles.css?v=3.1">
 </head>
 <body>
     <a href="#projects" class="skip-link" data-i18n="skip_link">Skip to projects</a>
@@ -121,16 +121,18 @@
         <div class="container">
             <h2 class="section-title" data-i18n="projects_title">Projects</h2>
 
-            <!-- Featured: NexaKnow -->
+            <!-- Software Development Category -->
             <div class="project-category">
-                <h3 class="category-title" data-i18n="category_featured">
+                <h3 class="category-title" data-i18n="category_software">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                        <polyline points="16 18 22 12 16 6"></polyline>
+                        <polyline points="8 6 2 12 8 18"></polyline>
                     </svg>
-                    Featured Project
+                    Software Development
                 </h3>
-
-                <article class="project-card project-featured" aria-labelledby="nexaknow-title">
+                <div class="projects-stack">
+                <!-- Project: NexaKnow -->
+                <article class="project-card project-card--wide" aria-labelledby="nexaknow-title">
                     <div class="featured-top">
                         <div class="project-image project-carousel project-carousel--wide" data-carousel>
                             <div class="carousel-container">
@@ -158,15 +160,15 @@
                         <div class="project-content featured-intro">
                             <p class="featured-tagline" data-i18n="nk_tagline">Built from scratch. Engineered for enterprise.</p>
                             <h4 class="project-title featured-title" id="nexaknow-title" data-i18n="nk_title">NexaKnow — Secure Enterprise AI Copilot</h4>
-                            <p class="featured-summary" data-i18n="nk_summary">An enterprise AI copilot that answers questions from internal company documents, grounded in and citing only the documents each user is permitted to read. I designed and developed its Retrieval-Augmented Generation (RAG) pipeline from scratch, without LangChain or LlamaIndex.</p>
-                            <p class="featured-note" data-i18n="nk_note">OpenAI models provide the embeddings and text generation. Document processing, chunking, retrieval, ranking, permission filtering and answer validation are custom implementations.</p>
+                            <p class="featured-summary" data-i18n="nk_summary">An enterprise AI copilot that answers questions from internal company documents, grounded in and citing only the documents each user is permitted to read. I designed and developed its Retrieval-Augmented Generation (RAG) pipeline from scratch.</p>
+                            <p class="featured-note" data-i18n="nk_note">Gemini 3.5 Flash-Lite writes the answers and Gemini Embedding 2 turns documents into vectors. Document processing, chunking, retrieval, ranking, permission filtering and answer validation are custom implementations.</p>
                             <div class="project-tech" aria-label="Technologies">
                                 <span class="tech-tag">Python</span>
                                 <span class="tech-tag">FastAPI</span>
                                 <span class="tech-tag">PostgreSQL</span>
                                 <span class="tech-tag">pgvector</span>
                                 <span class="tech-tag">SQLAlchemy</span>
-                                <span class="tech-tag">OpenAI API</span>
+                                <span class="tech-tag">Gemini API</span>
                                 <span class="tech-tag">React</span>
                                 <span class="tech-tag">TypeScript</span>
                                 <span class="tech-tag">Docker</span>
@@ -235,21 +237,11 @@
                         </p>
                     </div>
                 </article>
-            </div>
 
-            <!-- Software Development Category -->
-            <div class="project-category">
-                <h3 class="category-title" data-i18n="category_software">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                        <polyline points="16 18 22 12 16 6"></polyline>
-                        <polyline points="8 6 2 12 8 18"></polyline>
-                    </svg>
-                    Software Development
-                </h3>
-                <div class="projects-grid">
                     <!-- Project: Warehouse Inventory System -->
-                    <article class="project-card">
-                        <div class="project-image project-carousel" data-carousel>
+                    <article class="project-card project-card--wide">
+                        <div class="featured-top">
+                        <div class="project-image project-carousel project-carousel--wide" data-carousel>
                             <div class="carousel-container">
                                 <div class="carousel-slides">
                                     <img src="assets/projects/Software/W.I.M.S%20Inservio%20Home/Dashboard.png" width="1886" height="932" alt="Warehouse inventory dashboard" class="carousel-slide active" loading="lazy" decoding="async" data-i18n-alt="alt_wims1">
@@ -271,7 +263,7 @@
                                 <div class="carousel-dots"></div>
                             </div>
                         </div>
-                        <div class="project-content">
+                        <div class="project-content featured-intro">
                             <h4 class="project-title" data-i18n="proj1_title">Warehouse Inventory Management System</h4>
                             <p class="project-context" data-i18n="proj1_context">Inservio Home · Sydney, Australia</p>
                             <div class="project-meta">
@@ -306,6 +298,7 @@
                                 <span data-i18n="private_repo">Private repository. Code walkthrough available on request.</span>
                             </p>
                         </div>
+                        </div>
                     </article>
                 </div>
             </div>
@@ -320,13 +313,14 @@
                     </svg>
                     ML & Data
                 </h3>
-                <div class="projects-grid">
+                <div class="projects-stack">
                     <!-- Project: Soil Fertility Prediction -->
-                    <article class="project-card">
+                    <article class="project-card project-card--wide">
+                        <div class="featured-top">
                         <div class="project-image">
                             <img src="assets/projects/ML%20%26%20Data%20Analysis/2025/Soil%20Fertility%20Prediction/Feature%20Importance.png" width="825" height="547" alt="Feature importance chart for the soil fertility model" loading="lazy" decoding="async" data-i18n-alt="alt_soil">
                         </div>
-                        <div class="project-content">
+                        <div class="project-content featured-intro">
                             <h4 class="project-title" data-i18n="proj2_title">Soil Fertility Prediction</h4>
                             <div class="project-meta">
                                 <span class="project-label" data-i18n="label_problem">Problem:</span>
@@ -356,14 +350,16 @@
                                 <span data-i18n="btn_view_code">View Code</span>
                             </a>
                         </div>
+                        </div>
                     </article>
 
                     <!-- Project: Time Series Forecasting -->
-                    <article class="project-card">
+                    <article class="project-card project-card--wide">
+                        <div class="featured-top">
                         <div class="project-image">
                             <img src="assets/projects/ML%20%26%20Data%20Analysis/2025/Time%20Series%20Forescasting%20Analysis/Naive%20Forecasting.png" width="996" height="547" alt="Naive forecast compared with actual time series values" loading="lazy" decoding="async" data-i18n-alt="alt_ts">
                         </div>
-                        <div class="project-content">
+                        <div class="project-content featured-intro">
                             <h4 class="project-title" data-i18n="proj3_title">Time Series Forecasting</h4>
                             <div class="project-meta">
                                 <span class="project-label" data-i18n="label_problem">Problem:</span>
@@ -392,6 +388,7 @@
                                 </svg>
                                 <span data-i18n="btn_view_code">View Code</span>
                             </a>
+                        </div>
                         </div>
                     </article>
                 </div>
@@ -431,6 +428,7 @@
                     <ul class="skill-list">
                         <li class="tech-tag" data-i18n="skill_rag">Retrieval-Augmented Generation (RAG)</li>
                         <li class="tech-tag" data-i18n="skill_llm">LLM Integration</li>
+                        <li class="tech-tag">Gemini API</li>
                         <li class="tech-tag">OpenAI API</li>
                         <li class="tech-tag" data-i18n="skill_semantic">Semantic &amp; Vector Search</li>
                         <li class="tech-tag" data-i18n="skill_hybrid">Hybrid Search</li>
@@ -548,6 +546,6 @@
         </div>
     </footer>
 
-    <script src="script.js?v=3.0"></script>
+    <script src="script.js?v=3.1"></script>
 </body>
 </html>
